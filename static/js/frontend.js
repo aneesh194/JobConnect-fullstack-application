@@ -1,0 +1,1 @@
+// minimal js functions as above
